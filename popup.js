@@ -88,4 +88,9 @@ function getTimeAgo(date) {
 updateDisplay();
 
 // Auto-refresh every 2 seconds
-setInterval(updateDisplay, 2000);
+const refreshInterval = setInterval(updateDisplay, 2000);
+
+// Clean up interval when popup is closed
+window.addEventListener('unload', () => {
+  clearInterval(refreshInterval);
+});
