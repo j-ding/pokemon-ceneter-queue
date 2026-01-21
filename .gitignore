@@ -14,19 +14,25 @@ Thumbs.db
 *.swo
 *~
 
-# Image files (icons and screenshots)
-*.jpg
-*.jpeg
-*.png
-*.gif
-*.ico
-*.svg
-*.webp
-
-# Specific image patterns
+# Screenshots and promo images
 pkc_*.jpg
+pkc_*.JPG
 pkc_*.png
-icon*.png
+*-topaz-*.jpg
+*-topaz-*.JPG
+Screenshot*.png
+
+# Chrome subfolder (old duplicate)
+chrome/
+
+# Claude config
+.claude/
+
+# Builds folder
+builds/
+
+# Config files
+extension-name-config.yaml
 
 # Node (if you decide to add build tools later)
 node_modules/

@@ -1,13 +1,15 @@
 {
   "manifest_version": 3,
   "name": "Pokemon Center Queue Monitor",
-  "version": "1.0",
-  "description": "Shows your position in the Pokemon Center queue",
+  "version": "1.5.0",
+  "description": "Shows your position in the Pokemon Center queue with notifications",
   "permissions": [
     "webRequest",
     "webNavigation",
     "storage",
-    "tabs"
+    "tabs",
+    "notifications",
+    "alarms"
   ],
   "host_permissions": [
     "*://*.pokemoncenter.com/*"
